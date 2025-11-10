@@ -4,6 +4,6 @@ int main()
 {
     printf("Hello world");
     printf("\nThis is the test branch");
-    printf("\nThis is the branch WHat is love baby dont hurt me");
+    printf("This is a new branch");
     return 0;
 }
